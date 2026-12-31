@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d6efd">
+<title>JeanIva</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header>
+  <div class="top">
+    <div class="logo">🔧 JeanIva<span> Express</span></div>
+    <div class="search-wrap">
+      <input id="q" type="search" placeholder="Buscar producto..." autocomplete="off">
+    </div>
+  </div>
+  <div class="tabs" id="tabs"></div>
+</header>
+
+<div class="info" id="info"></div>
+
+<main>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" style="display:none">
+    <h3>Sin resultados</h3>
+    <p>Prueba con otra palabra o categoría.</p>
+  </div>
+</main>
+
+<button class="fab" id="fab">🛒 Pedido <span class="badge" id="badge">0</span></button>
+
+<div class="modal" id="modal">
+  <div class="sheet">
+    <header>
+      <h2>Mi pedido</h2>
+      <button class="close" id="closeM">×</button>
+    </header>
+    <div class="list" id="cartList"></div>
+    <div class="foot">
+      <div class="total"><span>Total</span><span id="total">$0</span></div>
+      <button class="send" id="send">📲 Enviar por WhatsApp</button>
+      <button class="clear" id="clear">Vaciar pedido</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

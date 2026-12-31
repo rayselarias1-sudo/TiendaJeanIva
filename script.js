@@ -10,7 +10,7 @@ const CATS = {
 
 const PRODUCTOS = [
   // HERRAMIENTAS
-  {n:"Alambre de amarrar cabilla",p:850,c:"herramientas"},
+  {n:"Alambre de amarrar cabilla",p:85,c:"herramientas"},
   {n:"Ángulo sencilla",p:1600,c:"herramientas"},
   {n:"Barrena de hierro",p:1800,c:"herramientas"},
   {n:"Barrena tugsteno",p:1450,c:"herramientas"},

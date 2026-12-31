@@ -173,7 +173,7 @@ let cartHistory = JSON.parse(localStorage.getItem("fe_history") || "[]");
 const norm = s => s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
 const fmt = n => {
   if (typeof n !== "number" || isNaN(n)) return "$100";
-  return "$" + n.toLocaleString("es-CU") + "CUP";
+  return "$" + n.toLocaleString("es-CU") + " CUP";
 };
 const priceText = p => {
   if (typeof p === "number" && !isNaN(p)) return {t: fmt(p), cls:""};
